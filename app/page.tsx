@@ -15,23 +15,68 @@ export default function Home() {
           <div className="self-end pr-4">2024</div>
         </div>
       </div>
-      <div className="grid grid-cols-3 gap-10 p-10 w-full h-screen">
+      {/* <div className="grid grid-cols-3 gap-10 p-10 w-full h-screen">
         <div className="grid gap-10">
-          <div className="h- bg-red-200 flex items-center justify-center">About Nina!</div>
-          <div className="h- bg-red-200 flex items-center justify-center">LinkedIn (yuck!)</div>
+          <div className="h- bg-red-200 flex items-center justify-center">
+            About Nina!
+          </div>
+          <div className="h- bg-red-200 flex items-center justify-center">
+            LinkedIn (yuck!)
+          </div>
         </div>
 
         <div className="grid gap-10">
-          <div className="h- bg-red-200 flex items-center justify-center">My Own Voice</div>
-          <div className="h- bg-red-200 flex items-center justify-center">InCrediBuild</div>
-          <div className="h- bg-red-200 flex items-center justify-center">Traverse Tech</div>
+          <div className="h- bg-red-200 flex items-center justify-center">
+            My Own Voice
+          </div>
+          <div className="h- bg-red-200 flex items-center justify-center">
+            InCrediBuild
+          </div>
+          <div className="h- bg-red-200 flex items-center justify-center">
+            Traverse Tech
+          </div>
         </div>
 
         <div className="grid gap-10">
-          <div className="h- bg-red-200 flex items-center justify-center">Misc Nina</div>
-          <div className="h- bg-red-200  flex items-center justify-center">Resume</div>
+          <div className="h- bg-red-200 flex items-center justify-center">
+            Misc Nina
+          </div>
+          <div className="h- bg-red-200  flex items-center justify-center">
+            Resume
+          </div>
+        </div>
+      </div> */}
+      <div className="flex flex-row p-4 md:p-10 gap-4 md:gap-10 w-full h-[70vh] md:h-[100vh]">
+        <div className="flex flex-col gap-4 md:gap-10 flex-grow basis-1/3">
+          <div className="bg-red-200 flex items-center justify-center flex-grow basis-[80%]">
+            About Nina!
+          </div>
+          <div className="bg-red-200 flex items-center justify-center flex-grow basis-[20%]">
+            LinkedIn (yuck!)
+          </div>
+        </div>
+
+        <div className="flex flex-col gap-4 md:gap-10 flex-grow basis-1/3">
+          <div className="bg-red-200 flex items-center justify-center flex-grow">
+            My Own Voice
+          </div>
+          <div className="bg-red-200 flex items-center justify-center flex-grow">
+            InCrediBuild
+          </div>
+          <div className="bg-red-200 flex items-center justify-center flex-grow">
+            Traverse Tech
+          </div>
+        </div>
+
+        <div className="flex flex-col gap-4 md:gap-10 flex-grow basis-1/3">
+          <div className="bg-red-200 flex items-center justify-center flex-grow">
+            Misc Nina
+          </div>
+          <div className="bg-red-200 flex items-center justify-center flex-grow">
+            Resume
+          </div>
         </div>
       </div>
-      </div>
+    </div>
   );
 }
