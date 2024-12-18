@@ -2,11 +2,11 @@ export default function Home() {
   return (
     <div className="w-full h-full bg-[url('/background.png')] bg-repeat bg-slate-500">
       <div className="w-full h-screen flex flex-col items-center justify-center">
-        <div className="flex flex-col w-1/2 bg-purple-500">
+        <div className="flex flex-col w-1/2 text-white ">
           <div>UX Portfolio</div>
-          <div className="h-64 w-full bg-red-500 flex flex-col">
+          <div className="h-64 w-full bg-red-200 text-black justify-center flex flex-col">
             <div>Nina Mindel</div>
-            <div className="flex flex-row gap-2">
+            <div className="flex flex-row gap-2 justify-center">
               <div>researcher</div>
               <div>&</div>
               <div>designer</div>
@@ -15,9 +15,23 @@ export default function Home() {
           <div className="self-end pr-4">2024</div>
         </div>
       </div>
-      <div className="w-full h-screen flex flex-col items-center justify-center">
-        <div className="w-10/12 h-96 bg-red-500"></div>
+      <div className="grid grid-cols-3 gap-10 p-10 w-full h-screen">
+        <div className="grid gap-10">
+          <div className="h- bg-red-200 flex items-center justify-center">About Nina!</div>
+          <div className="h- bg-red-200 flex items-center justify-center">LinkedIn (yuck!)</div>
+        </div>
+
+        <div className="grid gap-10">
+          <div className="h- bg-red-200 flex items-center justify-center">My Own Voice</div>
+          <div className="h- bg-red-200 flex items-center justify-center">InCrediBuild</div>
+          <div className="h- bg-red-200 flex items-center justify-center">Traverse Tech</div>
+        </div>
+
+        <div className="grid gap-10">
+          <div className="h- bg-red-200 flex items-center justify-center">Misc Nina</div>
+          <div className="h- bg-red-200  flex items-center justify-center">Resume</div>
+        </div>
       </div>
-    </div>
+      </div>
   );
 }
