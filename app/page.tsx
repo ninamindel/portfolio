@@ -1,7 +1,7 @@
 import Image from "next/image";
 export default function Home() {
   return (
-    <div className="w-full h-full bg-[url('/background.png')] bg-repeat bg-slate-500">
+    <div className="w-full h-full bg-[url('/backtile4.png')] bg-repeat bg-slate-500">
       <div className="w-full h-screen flex flex-col items-center justify-center">
         <div className="flex flex-col w-1/2 font-bold rotate-[-4deg]">
           <div className="flex flex-row w-full justify-start relative">
