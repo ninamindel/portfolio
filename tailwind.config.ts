@@ -9,10 +9,16 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        primary: "#686AEA",
+        secondary: "#2A4C9B",
+      },
+      textColor: {
+        primary: "white",
+        secondary: "black",
+        // accent: "#686AEA",
       },
     },
   },
-  plugins: [],
+
+  plugins: [require("@tailwindcss/aspect-ratio")],
 } satisfies Config;
