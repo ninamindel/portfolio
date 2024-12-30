@@ -7,6 +7,7 @@ import Link from "next/link";
 interface HomeCardProps {
   children: React.ReactNode;
   linkName: string;
+  type: string;
   rotateDirection: string;
   cardAppearDuration: number;
   tapeUnfoldDuration: number;
@@ -18,6 +19,7 @@ interface HomeCardProps {
 export default function HomeCard({
   children,
   linkName,
+  type,
   rotateDirection,
   cardAppearDuration,
   tapeUnfoldDuration,
@@ -26,7 +28,6 @@ export default function HomeCard({
   basis,
 }: HomeCardProps) {
   const [isHovered, setIsHovered] = useState(false);
-  console.log(isHovered);
   return (
     <Link
       href={`/${linkName}`}
@@ -46,15 +47,15 @@ export default function HomeCard({
         <motion.div
           animate={
             isHovered
-              ? { translateY: "-140%", scale: 1.3 }
-              : { translateY: 0, scale: 1 }
+              ? { translateY: "-150%", scale: 1.3, opacity: 0 }
+              : { translateY: 0, scale: 1, opacity: 1 }
           }
           transition={{ duration: 0.3, ease: "easeInOut" }}
           className="inline-block"
         >
           <Image
             // style={{ scale: 0.5 }}
-            className="scale-50 sm:scale-75 lg:scale-100"
+            className="scale-50 sm:scale-75 lg:scale-100 xl:scale-125"
             src="/tape.png"
             alt="logo"
             width={100}
@@ -82,9 +83,156 @@ export default function HomeCard({
           whileInView={{ y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: cardAppearDuration, delay: delay }}
-          className="bg-primary w-full h-full justify-center items-center flex border-black border shadow-md shadow-black p-2"
+          className="bg-primary w-full h-full flex flex-col items-end justify-end border-black border shadow-md shadow-black overflow-hidden"
         >
-          {children}
+          {/* {children} */}
+          {type === "horizontal" ? (
+            <>
+              <motion.h1
+                initial={{
+                  position: "absolute",
+                  top: "50%",
+                  left: "50%",
+                  x: "-50%",
+                  y: "-50%",
+                }}
+                animate={
+                  isHovered
+                    ? { top: "0%", left: "0%", x: "20%", y: "25%", scale: 1 }
+                    : {
+                        top: "50%",
+                        left: "50%",
+                        x: "-50%",
+                        y: "-50%",
+                        scale: 2,
+                      }
+                }
+                transition={{ duration: 0.5, ease: "easeInOut" }}
+                className="text-white text-md sm:text-3xl font-bold"
+              >
+                Hello
+              </motion.h1>
+
+              <div className="relative w-10/12 h-full">
+                <motion.img
+                  src="/cat1.jpg"
+                  alt="Cat 1"
+                  width={16}
+                  height={9}
+                  className="absolute bottom-0 w-full rounded-tl-lg"
+                  initial={{ opacity: 1, y: "100%", x: "50%" }}
+                  animate={
+                    isHovered
+                      ? { y: "20.8%", x: "30%" }
+                      : { y: "100%", x: "50%" }
+                  }
+                  transition={{ duration: 0.5, ease: "easeInOut" }}
+                />
+
+                <motion.img
+                  src="/cat2.jpg"
+                  alt="Cat 2"
+                  width={16}
+                  height={9}
+                  className="absolute bottom-0 w-full rounded-tl-lg"
+                  initial={{ opacity: 1, y: "100%", x: "50%" }}
+                  animate={
+                    isHovered
+                      ? { y: "47.2%", x: "15%" }
+                      : { y: "100%", x: "50%" }
+                  }
+                  transition={{ duration: 0.5, ease: "easeInOut", delay: 0.1 }}
+                />
+
+                <motion.img
+                  src="/cat3.jpeg"
+                  alt="Cat 3"
+                  width={16}
+                  height={9}
+                  className="absolute bottom-0 w-full rounded-tl-lg"
+                  initial={{ opacity: 1, y: "100%", x: "30%" }}
+                  animate={
+                    isHovered
+                      ? { y: "73.6%", x: "0%" }
+                      : { y: "100%", x: "30%" }
+                  }
+                  transition={{ duration: 0.5, ease: "easeInOut", delay: 0.2 }}
+                />
+              </div>
+            </>
+          ) : (
+            <>
+              <motion.h1
+                initial={{
+                  position: "absolute",
+                  top: "50%",
+                  left: "50%",
+                  x: "-50%",
+                  y: "-50%",
+                }}
+                animate={
+                  isHovered
+                    ? { top: "0%", left: "0%", x: "20%", y: "25%", scale: 1 }
+                    : {
+                        top: "50%",
+                        left: "50%",
+                        x: "-50%",
+                        y: "-50%",
+                        scale: 2,
+                      }
+                }
+                transition={{ duration: 0.5, ease: "easeInOut" }}
+                className="text-white text-md sm:text-3xl font-bold"
+              >
+                Hello
+              </motion.h1>
+
+              <div className="relative w-10/12 h-full">
+                <motion.img
+                  src="/cat1.jpg"
+                  alt="Cat 1"
+                  width={16}
+                  height={9}
+                  className="absolute bottom-0 w-full rounded-l-full origin-bottom-right"
+                  initial={{ opacity: 1, y: "-10%", x: "0%", rotate: 90 }}
+                  animate={
+                    isHovered
+                      ? { y: "-10%", x: "10%", rotate: 14 }
+                      : { y: "-10%", x: "10%", rotate: 90 }
+                  }
+                  transition={{ duration: 0.5, ease: "easeInOut", delay: 0.1 }}
+                />
+                <motion.img
+                  src="/cat2.jpg"
+                  alt="Cat 2"
+                  width={16}
+                  height={9}
+                  className="absolute bottom-0 w-full rounded-l-full origin-bottom-right"
+                  initial={{ opacity: 1, y: "20%", x: "0%", rotate: 90 }}
+                  animate={
+                    isHovered
+                      ? { y: "20%", x: "5%", rotate: 8 }
+                      : { y: "20%", x: "5%", rotate: 90 }
+                  }
+                  transition={{ duration: 0.5, ease: "easeInOut", delay: 0.1 }}
+                />
+                <motion.img
+                  src="/cat3.jpeg"
+                  alt="Cat 3"
+                  width={16}
+                  height={9}
+                  className="absolute bottom-0 w-full rounded-l-full origin-bottom-right"
+                  initial={{ opacity: 1, y: "50%", x: "0%", rotate: 90 }}
+                  animate={
+                    isHovered
+                      ? { y: "50%", x: "0%", rotate: 2 }
+                      : { y: "50%", x: "0%", rotate: 90 }
+                  }
+                  transition={{ duration: 0.5, ease: "easeInOut" }}
+                />
+              </div>
+            </>
+          )}
         </motion.div>
       </motion.div>
     </Link>

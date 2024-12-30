@@ -31,8 +31,6 @@ export default function Home() {
     offset: ["start end", "end start"],
   });
 
-  console.log(mainCardScroll);
-
   return (
     <div
       className="w-full h-full bg-[url('/backtile.png')] bg-repeat"
@@ -149,17 +147,18 @@ export default function Home() {
           className="absolute bottom-8 flex flex-col items-center"
           style={{ opacity: useTransform(mainCardScroll, [0.5, 0.6], [1, 0]) }}
         >
-          <span className="text-secondary text-md font-[400] animate-bounce rounded-lg">
+          <span className="text-secondary text-md font-[700] animate-bounce rounded-lg">
             Scroll Down
           </span>
           <ChevronDownIcon className="h-8 w-8 text-secondary animate-bounce" />
         </motion.div>
       </div>
       <div className="flex flex-col justify-center w-full h-[80vh] sm:h-[100vh]">
-        <div className="flex flex-row p-8 md:p-10 lg:p-20 gap-8 md:gap-10 lg:gap-20 w-full h-[70%] sm:h-[70%] lg:h-[100%] text-md sm:text-3xl">
+        <div className="flex flex-row p-8 md:p-10 lg:p-20 gap-8 md:gap-10 lg:gap-20 w-full h-[70%] sm:h-[70%] lg:h-[100%]">
           <div className="flex flex-col gap-8 md:gap-10 lg:gap-20 flex-grow basis-1/3">
             <HomeCard
               linkName="about"
+              type="square"
               rotateDirection={rotateDirections[0]}
               cardAppearDuration={cardAppearDuration}
               tapeUnfoldDuration={tapeUnfoldDuration}
@@ -171,6 +170,7 @@ export default function Home() {
             </HomeCard>
             <HomeCard
               linkName="linkedIn"
+              type="square"
               rotateDirection={rotateDirections[1]}
               cardAppearDuration={cardAppearDuration}
               tapeUnfoldDuration={tapeUnfoldDuration}
@@ -185,6 +185,7 @@ export default function Home() {
           <div className="flex flex-col gap-8 md:gap-10 lg:gap-20 flex-grow basis-1/3">
             <HomeCard
               linkName="my-own-voice"
+              type="horizontal"
               rotateDirection={rotateDirections[2]}
               cardAppearDuration={cardAppearDuration}
               tapeUnfoldDuration={tapeUnfoldDuration}
@@ -195,6 +196,7 @@ export default function Home() {
             </HomeCard>
             <HomeCard
               linkName="incredibuild"
+              type="horizontal"
               rotateDirection={rotateDirections[3]}
               cardAppearDuration={cardAppearDuration}
               tapeUnfoldDuration={tapeUnfoldDuration}
@@ -205,6 +207,7 @@ export default function Home() {
             </HomeCard>
             <HomeCard
               linkName="traverse-tech"
+              type="horizontal"
               rotateDirection={rotateDirections[4]}
               cardAppearDuration={cardAppearDuration}
               tapeUnfoldDuration={tapeUnfoldDuration}
@@ -218,6 +221,7 @@ export default function Home() {
           <div className="flex flex-col gap-8 md:gap-10 lg:gap-20 flex-grow basis-1/3">
             <HomeCard
               linkName="misc-nina"
+              type="square"
               rotateDirection={rotateDirections[5]}
               cardAppearDuration={cardAppearDuration}
               tapeUnfoldDuration={tapeUnfoldDuration}
@@ -228,6 +232,7 @@ export default function Home() {
             </HomeCard>
             <HomeCard
               linkName="resume"
+              type="square"
               rotateDirection={rotateDirections[6]}
               cardAppearDuration={cardAppearDuration}
               tapeUnfoldDuration={tapeUnfoldDuration}
