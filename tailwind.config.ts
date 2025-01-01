@@ -9,7 +9,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: "#686AEA",
+        primary: "#7089EF",
         secondary: "#2A4C9B",
       },
       textColor: {

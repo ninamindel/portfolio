@@ -112,11 +112,11 @@ export default function Home() {
                 <div>Mindel</div>
               </div>
               <div className="flex flex-row gap-[4px] sm:self-end text-2xl sm:text-3xl font-[600]0">
-                <div className="text-white bg-secondary px-[3px] rounded-md">
+                <div className="text-white bg-black px-[3px] rounded-md">
                   researcher
                 </div>
                 <div className="text-secondary">&</div>
-                <div className="text-white bg-secondary px-[3px] rounded-md">
+                <div className="text-white bg-black px-[3px] rounded-md">
                   designer
                 </div>
               </div>
