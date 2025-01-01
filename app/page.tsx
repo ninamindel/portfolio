@@ -165,9 +165,7 @@ export default function Home() {
               initialY={initialYs}
               delay={delays[0]}
               basis="basis-[80%]"
-            >
-              <h1 className="text-center">About Nina</h1>
-            </HomeCard>
+            ></HomeCard>
             <HomeCard
               linkName="linkedIn"
               type="square"
@@ -177,9 +175,7 @@ export default function Home() {
               initialY={initialYs}
               delay={delays[1]}
               basis="basis-[20%]"
-            >
-              <h1 className="text-center">LinkedIn</h1>
-            </HomeCard>
+            ></HomeCard>
           </div>
 
           <div className="flex flex-col gap-8 md:gap-10 lg:gap-20 flex-grow basis-1/3">
@@ -191,9 +187,7 @@ export default function Home() {
               tapeUnfoldDuration={tapeUnfoldDuration}
               initialY={initialYs}
               delay={delays[2]}
-            >
-              <h1 className="text-center">My Own Voice</h1>
-            </HomeCard>
+            ></HomeCard>
             <HomeCard
               linkName="incredibuild"
               type="horizontal"
@@ -202,9 +196,7 @@ export default function Home() {
               tapeUnfoldDuration={tapeUnfoldDuration}
               initialY={initialYs}
               delay={delays[3]}
-            >
-              <h1 className="text-center">InCrediBuild</h1>
-            </HomeCard>
+            ></HomeCard>
             <HomeCard
               linkName="traverse-tech"
               type="horizontal"
@@ -213,9 +205,7 @@ export default function Home() {
               tapeUnfoldDuration={tapeUnfoldDuration}
               initialY={initialYs}
               delay={delays[4]}
-            >
-              <h1 className="text-center">Traverse Tech</h1>
-            </HomeCard>
+            ></HomeCard>
           </div>
 
           <div className="flex flex-col gap-8 md:gap-10 lg:gap-20 flex-grow basis-1/3">
@@ -227,9 +217,7 @@ export default function Home() {
               tapeUnfoldDuration={tapeUnfoldDuration}
               initialY={initialYs}
               delay={delays[5]}
-            >
-              <h1 className="text-center">Misc Nina</h1>
-            </HomeCard>
+            ></HomeCard>
             <HomeCard
               linkName="resume"
               type="square"
@@ -238,9 +226,7 @@ export default function Home() {
               tapeUnfoldDuration={tapeUnfoldDuration}
               initialY={initialYs}
               delay={delays[6]}
-            >
-              <h1 className="text-center">Resume</h1>
-            </HomeCard>
+            ></HomeCard>
           </div>
         </div>
       </div>

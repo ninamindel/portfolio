@@ -9,7 +9,9 @@ const crimsonText = Crimson_Text({
 export const metadata: Metadata = {
   title: "Nina Mindel",
   description: "My portfolio!",
-  icons: ["/favicon.ico"],
+  icons: {
+    icon: "/logo.png",
+  },
 };
 
 export default function RootLayout({
