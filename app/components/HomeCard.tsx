@@ -5,7 +5,6 @@ import { useState } from "react";
 import Link from "next/link";
 
 interface HomeCardProps {
-  children: React.ReactNode;
   linkName: string;
   type: string;
   rotateDirection: string;
@@ -17,7 +16,6 @@ interface HomeCardProps {
 }
 
 export default function HomeCard({
-  children,
   linkName,
   type,
   rotateDirection,
