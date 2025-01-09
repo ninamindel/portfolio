@@ -5,6 +5,7 @@ import { useState } from "react";
 import Link from "next/link";
 
 interface HomeCardProps {
+  setIsShifted: React.Dispatch<React.SetStateAction<boolean>>;
   linkName: string;
   type: string;
   rotateDirection: string;
@@ -16,6 +17,7 @@ interface HomeCardProps {
 }
 
 export default function HomeCard({
+  setIsShifted,
   linkName,
   type,
   rotateDirection,
@@ -27,8 +29,8 @@ export default function HomeCard({
 }: HomeCardProps) {
   const [isHovered, setIsHovered] = useState(false);
   return (
-    <Link
-      href={`/${linkName}`}
+    <div
+      onClick={() => setIsShifted(true)}
       className={`flex items-center justify-center flex-grow relative ${basis}`}
     >
       <motion.div
@@ -106,9 +108,9 @@ export default function HomeCard({
                       }
                 }
                 transition={{ duration: 0.5, ease: "easeInOut" }}
-                className="text-white text-md sm:text-3xl font-bold"
+                className="text-white font-bold text-center"
               >
-                Hello
+                {linkName}
               </motion.h1>
 
               <div className="relative w-10/12 h-full">
@@ -182,7 +184,7 @@ export default function HomeCard({
                 transition={{ duration: 0.5, ease: "easeInOut" }}
                 className="text-white text-md sm:text-3xl font-bold"
               >
-                Hello
+                {linkName}
               </motion.h1>
 
               <div className="relative w-10/12 h-full">
@@ -233,6 +235,6 @@ export default function HomeCard({
           )}
         </motion.div>
       </motion.div>
-    </Link>
+    </div>
   );
 }
