@@ -11,6 +11,7 @@ export default {
       colors: {
         primary: "#7089EF",
         secondary: "#2A4C9B",
+        accent: "#D9D9D9",
       },
       textColor: {
         primary: "white",
@@ -20,5 +21,8 @@ export default {
     },
   },
 
-  plugins: [require("@tailwindcss/aspect-ratio")],
+  plugins: [
+    require("@tailwindcss/aspect-ratio"),
+    require("tailwindcss-text-stroke"),
+  ],
 } satisfies Config;

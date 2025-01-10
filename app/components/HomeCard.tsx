@@ -5,6 +5,7 @@ import { useState } from "react";
 import Link from "next/link";
 
 interface HomeCardProps {
+  setSelectedContent: React.Dispatch<React.SetStateAction<string>>;
   setIsShifted: React.Dispatch<React.SetStateAction<boolean>>;
   linkName: string;
   type: string;
@@ -17,6 +18,7 @@ interface HomeCardProps {
 }
 
 export default function HomeCard({
+  setSelectedContent,
   setIsShifted,
   linkName,
   type,
@@ -30,7 +32,10 @@ export default function HomeCard({
   const [isHovered, setIsHovered] = useState(false);
   return (
     <div
-      onClick={() => setIsShifted(true)}
+      onClick={() => {
+        setIsShifted(true);
+        setSelectedContent(linkName);
+      }}
       className={`flex items-center justify-center flex-grow relative ${basis}`}
     >
       <motion.div
@@ -70,6 +75,7 @@ export default function HomeCard({
         onHoverEnd={() => {
           setIsHovered(false);
         }}
+        style={{ cursor: isHovered ? "pointer" : "default" }}
         animate={
           isHovered
             ? { scale: 1.1, rotate: rotateDirection === "right" ? 4 : -4 }
@@ -123,13 +129,13 @@ export default function HomeCard({
                   initial={{ opacity: 1, y: "100%", x: "50%" }}
                   animate={
                     isHovered
-                      ? { y: "20.8%", x: "30%" }
+                      ? { y: "20.8%", x: "0%" }
                       : { y: "100%", x: "50%" }
                   }
                   transition={{ duration: 0.5, ease: "easeInOut" }}
                 />
 
-                <motion.img
+                {/* <motion.img
                   src="/cat2.jpg"
                   alt="Cat 2"
                   width={16}
@@ -157,10 +163,10 @@ export default function HomeCard({
                       : { y: "100%", x: "30%" }
                   }
                   transition={{ duration: 0.5, ease: "easeInOut", delay: 0.2 }}
-                />
+                /> */}
               </div>
             </>
-          ) : (
+          ) : type === "vertical" ? (
             <>
               <motion.h1
                 initial={{
@@ -232,7 +238,20 @@ export default function HomeCard({
                 />
               </div>
             </>
-          )}
+          ) : type === "link" ? (
+            <Link
+              href={`${
+                linkName === "linkedin"
+                  ? "https://www.linkedin.com/in/ninamindel/"
+                  : "https://github.com/ninamindel"
+              }`}
+              className="w-full h-full"
+            >
+              <h1 className="text-white text-md sm:text-3xl font-bold absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                {linkName}
+              </h1>
+            </Link>
+          ) : null}
         </motion.div>
       </motion.div>
     </div>

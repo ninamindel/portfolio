@@ -3,10 +3,10 @@ import { Crimson_Text } from "next/font/google";
 import "./globals.css";
 import { useState } from "react";
 
-const crimsonText = Crimson_Text({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
-});
+// const crimsonText = Crimson_Text({
+//   subsets: ["latin"],
+//   weight: ["400", "600", "700"],
+// });
 export const metadata: Metadata = {
   title: "Nina Mindel",
   description: "My portfolio!",
