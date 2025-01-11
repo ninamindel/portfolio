@@ -102,10 +102,10 @@ export default function MyOwnVoice({ setIsShifted }: AboutMeProps) {
             className="flex flex-col origin-top-left w-1/2 h-full bg-primary absolute top-0 left-0 outline outline-black outline-1"
           >
             <div className="flex flex-col relative p-[10%] tracking-[15px] text-center justify-center items-center">
-              <div className="text-black z-10 text-7xl font-bold">
+              <div className="text-black z-10 text-3xl lg:text-4xl xl:text-5xl 2xl:text-6xl font-bold">
                 THE PROCESS
               </div>
-              <div className="w-[80%] h-8 bg-accent opacity-50 absolute"></div>
+              <div className="w-[80%] h-[10%] bg-accent opacity-50 absolute"></div>
             </div>
           </motion.div>
         </div>
