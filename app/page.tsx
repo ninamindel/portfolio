@@ -74,6 +74,7 @@ export default function Home() {
     window.addEventListener("resize", handleResize);
     return () => window.removeEventListener("resize", handleResize);
   }, [isShifted]);
+
   return (
     <html
       lang="en"
@@ -85,7 +86,7 @@ export default function Home() {
       >
         <motion.div
           // className={`w-[220vw] h-full bg-[url('/backtile.png')] bg-repeat`}
-          className={`${crimsonText.className} min-h-screen flex flex-col align-center w-[220vw] overflow-x-hidden bg-[url('/backtile.png')] bg-repeat`}
+          className={`${crimsonText.className} min-h-screen flex flex-col justify-between w-[220vw] overflow-x-hidden bg-[url('/backtile.png')] bg-repeat`}
           // className={`${crimsonText.className} h-[200vh] overflow-y-hidden flex flex-col align-center w-[220vw] overflow-x-hidden bg-[url('/backtile.png')] bg-repeat`}
           // className={`w-[220vw] h-full`}
           animate={{ x: isShifted ? "-110vw" : "-10vw" }}
@@ -319,13 +320,18 @@ export default function Home() {
               </div>
             </div>
             <div
-              className="w-screen h-full p-16 flex flex-col gap-16"
+              className="w-screen h-full p-4 sm:p-16 flex flex-col gap-16"
               ref={contentRef}
             >
               {selectedContent === "Nina Mindel" ? (
-                <AboutMe setIsShifted={setIsShifted} />
-              ) : (
+                <AboutMe
+                  setIsShifted={setIsShifted}
+                  setSelectedContent={setSelectedContent}
+                />
+              ) : selectedContent === "My Own Voice" ? (
                 <MyOwnVoice setIsShifted={setIsShifted} />
+              ) : (
+                <></>
               )}
             </div>
           </div>

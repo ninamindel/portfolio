@@ -18,6 +18,7 @@ body {
   color: var(--foreground);
   background: var(--background);
   cursor: url("/cursor.png"), auto;
+  overflow-x: hidden;
 }
 
 .repeated-background {

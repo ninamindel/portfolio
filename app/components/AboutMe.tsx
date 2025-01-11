@@ -4,9 +4,13 @@ import { motion } from "framer-motion";
 
 interface AboutMeProps {
   setIsShifted: React.Dispatch<React.SetStateAction<boolean>>;
+  setSelectedContent: React.Dispatch<React.SetStateAction<string>>;
 }
 
-export default function AboutMe({ setIsShifted }: AboutMeProps) {
+export default function AboutMe({
+  setIsShifted,
+  setSelectedContent,
+}: AboutMeProps) {
   const initialYs = 40;
   const cardAppearDuration = 0.5;
   const tapeUnfoldDuration = 0.8;
@@ -15,7 +19,10 @@ export default function AboutMe({ setIsShifted }: AboutMeProps) {
       <div className="flex flex-row w-full h-32 gap-8">
         <button
           className="w-32 h-32 text-black font-bold text-2xl text-start"
-          onClick={() => setIsShifted(false)}
+          onClick={() => {
+            setIsShifted(false);
+            setTimeout(() => setSelectedContent("0"), 1000);
+          }}
         >
           <div>Back</div>
         </button>
@@ -53,14 +60,14 @@ export default function AboutMe({ setIsShifted }: AboutMeProps) {
           <div>About Me</div>
         </div>
       </div>
-      <div className="flex flex-row w-full h-full gap-8">
-        <div className="basis-[40%] items-center justify-between flex flex-row md:flex-col">
+      <div className="flex flex-col lg:flex-row w-full h-full gap-16 lg:gap-8 pb-8 ">
+        <div className="basis-[40%] items-center justify-between flex gap-y-8 flex-col sm:flex-row lg:flex-col gap-x-8 lg:gap-x-0">
           <motion.div
             initial={{ y: initialYs }}
             whileInView={{ y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: cardAppearDuration, delay: 0 }}
-            className="relative w-[60%] flex flex-col items-center justify-end gap-y-4 py-4 shadow-md shadow-black bg-white outline-primary outline outline-4 rounded-xl pt-[8%]"
+            className="relative w-[80%] 2xl:w-[60%] flex flex-col items-center justify-end gap-y-4 py-4 shadow-md shadow-black bg-white outline-primary outline outline-4 rounded-xl pt-[8%]"
           >
             <motion.div
               initial={{ opacity: 0, scale: 1.5 }}
@@ -92,7 +99,7 @@ export default function AboutMe({ setIsShifted }: AboutMeProps) {
             />
           </motion.div>
 
-          <div className="relative flex flex-row w-full justify-center h-[20%]">
+          <div className="relative flex flex-row w-full sm:w-[80%] justify-center lg:h-[20%]">
             <motion.div
               initial={{ scaleX: 0 }}
               whileInView={{ scaleX: 1 }}
@@ -128,9 +135,9 @@ export default function AboutMe({ setIsShifted }: AboutMeProps) {
               whileInView={{ y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: cardAppearDuration, delay: 0 }}
-              className="gap-x-12 flex h-full px-12 items-center flex-row w-full bg-primary border-black border shadow-md shadow-black text-white font-bold text-5xl"
+              className="flex h-full py-4 gap-y-4 lg:gap-y-0 lg:py-0 px-4 sm:px-0 lg:px-8 items-center justify-between flex-row sm:flex-col lg:flex-row w-full bg-primary border-black border shadow-md shadow-black text-white font-bold text-5xl"
             >
-              <div className="flex flex-col text-white text-2xl items-start justify-center">
+              <div className="flex flex-col text-white text-sm sm:text-lg md:text-xl lg:text-md xl:text-xl 2xl:text-2xl items-start justify-center">
                 <div>B.S., Human Centered Design</div>
                 <div>Olin College of Engineering</div>
                 <div>May 2026</div>
@@ -140,13 +147,14 @@ export default function AboutMe({ setIsShifted }: AboutMeProps) {
                 width={170}
                 height={88}
                 alt="Olin logo"
-                className="w-[170px] h-[88px]"
+                // className="w-[170px] h-[88px]"
+                className="w-[30%] sm:w-[45%] lg:w-[33%]"
               ></Image>
             </motion.div>
           </div>
         </div>
 
-        <div className="basis-[60%] relative justify-center flex h-full">
+        <div className="basis-[60%] relative items-center flex flex-col h-full pb-8 sm:pb-0">
           <motion.div
             initial={{ scaleX: 0 }}
             whileInView={{ scaleX: 1 }}
