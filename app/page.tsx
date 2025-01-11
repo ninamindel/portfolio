@@ -7,6 +7,13 @@ import { useRef, useState, useEffect } from "react";
 import { Crimson_Text } from "next/font/google";
 import AboutMe from "./components/AboutMe";
 import MyOwnVoice from "./components/MyOwnVoice";
+import dynamic from "next/dynamic";
+import type { AppProps } from "next/app";
+
+// Dynamically import the DrawCanvas without server-side rendering
+const DrawCanvas = dynamic(() => import("./components/DrawCanvas"), {
+  ssr: false,
+});
 
 const crimsonText = Crimson_Text({
   subsets: ["latin"],
@@ -67,14 +74,14 @@ export default function Home() {
     window.addEventListener("resize", handleResize);
     return () => window.removeEventListener("resize", handleResize);
   }, [isShifted]);
-
   return (
     <html
       lang="en"
       className={`overflow-x-hidden ${isShifted ? "overflow-y-hidden" : ""}`}
     >
       <body
-      // className={`${crimsonText.className} min-h-screen flex flex-col align-center w-[100vw] overflow-x-hidden bg-[url('/backtile.png')] bg-repeat`}
+        // className={`${crimsonText.className} min-h-screen flex flex-col align-center w-[100vw] overflow-x-hidden bg-[url('/backtile.png')] bg-repeat`}
+        className="select-none"
       >
         <motion.div
           // className={`w-[220vw] h-full bg-[url('/backtile.png')] bg-repeat`}
@@ -323,6 +330,7 @@ export default function Home() {
             </div>
           </div>
         </motion.div>
+        <DrawCanvas />
       </body>
     </html>
   );

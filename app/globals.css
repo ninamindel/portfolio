@@ -17,6 +17,7 @@
 body {
   color: var(--foreground);
   background: var(--background);
+  cursor: url("/backtile.png"), auto;
 }
 
 .repeated-background {

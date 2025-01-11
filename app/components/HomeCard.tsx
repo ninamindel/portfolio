@@ -75,7 +75,9 @@ export default function HomeCard({
         onHoverEnd={() => {
           setIsHovered(false);
         }}
-        style={{ cursor: isHovered ? "pointer" : "default" }}
+        style={{
+          cursor: isHovered ? `url("/thumb_tack.png") 10 10, auto` : "default",
+        }}
         animate={
           isHovered
             ? { scale: 1.1, rotate: rotateDirection === "right" ? 4 : -4 }
@@ -246,6 +248,11 @@ export default function HomeCard({
                   : "https://github.com/ninamindel"
               }`}
               className="w-full h-full"
+              style={{
+                cursor: isHovered
+                  ? `url("/thumb_tack.png") 10 10, auto`
+                  : "default",
+              }}
             >
               <h1 className="text-white text-md sm:text-3xl font-bold absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
                 {linkName}
