@@ -250,7 +250,7 @@ export default function HomeCard({
               className="w-full h-full"
               style={{
                 cursor: isHovered
-                  ? `url("/thumb_tack.png") 10 10, auto`
+                  ? `url("/pointer.png") 10 10, auto`
                   : "default",
               }}
             >
