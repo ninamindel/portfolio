@@ -31,8 +31,18 @@ export default function HomeCard({
 }: HomeCardProps) {
   const [isHovered, setIsHovered] = useState(false);
   return (
-    <div
+    <button
       onClick={() => {
+        if (type === "link") {
+          if (linkName === "linkedin") {
+            window.open(
+              "https://www.linkedin.com/in/abhishekrathore/",
+              "_blank"
+            );
+          } else {
+            window.open("https://github.com/ninamindel", "_blank");
+          }
+        }
         setIsShifted(true);
         setSelectedContent(linkName);
       }}
@@ -241,12 +251,7 @@ export default function HomeCard({
               </div>
             </>
           ) : type === "link" ? (
-            <Link
-              href={`${
-                linkName === "linkedin"
-                  ? "https://www.linkedin.com/in/ninamindel/"
-                  : "https://github.com/ninamindel"
-              }`}
+            <div
               className="w-full h-full"
               style={{
                 cursor: isHovered
@@ -257,10 +262,10 @@ export default function HomeCard({
               <h1 className="text-white text-md sm:text-3xl font-bold absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
                 {linkName}
               </h1>
-            </Link>
+            </div>
           ) : null}
         </motion.div>
       </motion.div>
-    </div>
+    </button>
   );
 }
