@@ -82,16 +82,10 @@ export default function Home() {
       lang="en"
       className={`overflow-x-hidden ${isShifted ? "overflow-y-hidden" : ""}`}
     >
-      <body
-        // className={`${crimsonText.className} min-h-screen flex flex-col align-center w-[100vw] overflow-x-hidden bg-[url('/backtile.svg')] bg-repeat`}
-        className="select-none"
-      >
+      <body className="select-none">
         <MotionConfig reducedMotion="user">
           <motion.div
-            // className={`w-[220vw] h-full bg-[url('/backtile.svg')] bg-repeat`}
             className={`${crimsonText.className} min-h-screen flex flex-col justify-between w-[220vw] overflow-x-hidden bg-[url('/backtile.svg')] bg-repeat`}
-            // className={`${crimsonText.className} h-[200vh] overflow-y-hidden flex flex-col align-center w-[220vw] overflow-x-hidden bg-[url('/backtile.svg')] bg-repeat`}
-            // className={`w-[220vw] h-full`}
             animate={{ x: isShifted ? "-110vw" : "-10vw" }}
             initial={{ x: "-10vw" }}
             transition={{ duration: 1.5, ease: "anticipate" }}
