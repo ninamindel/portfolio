@@ -22,7 +22,7 @@ body {
 }
 
 .repeated-background {
-  background-image: url("/backtile.png");
+  background-image: url("/backtile.svg");
   background-repeat: repeat;
   width: 100%;
   height: 100vh; /* or any desired height */
