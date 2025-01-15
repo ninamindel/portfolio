@@ -121,8 +121,9 @@ export default function MyOwnVoice() {
               duration: 1.5,
               ease: "anticipate",
             }}
-            className={`flex flex-col h-full w-full absolute ${hideCard2 ? "hidden" : ""
-              }`}
+            className={`flex flex-col h-full w-full absolute ${
+              hideCard2 ? "hidden" : ""
+            }`}
             onAnimationComplete={() => {
               // If we&apos;ve just animated off-screen, hide the div
               if (selectedContent > 1) {
@@ -175,8 +176,9 @@ export default function MyOwnVoice() {
               duration: 1.5,
               ease: "anticipate",
             }}
-            className={`flex flex-col h-full w-full absolute ${hideCard1 ? "hidden" : ""
-              }`}
+            className={`flex flex-col h-full w-full absolute ${
+              hideCard1 ? "hidden" : ""
+            }`}
             onAnimationComplete={() => {
               // If we&apos;ve just animated off-screen, hide the div
               if (selectedContent > 0) {
@@ -203,9 +205,9 @@ export default function MyOwnVoice() {
                 </div>
                 <div className="flex flex-col h-full w-full text-black text-[clamp(1rem,1.6vw,1.8rem)] mt-8">
                   At the MIT Disability Hackathon, our team was inspired by the
-                  story of Jon Mowl, the &quot;Man with a Thousand Voices,&quot; a
-                  deaf individual who uses ASL interpreters to communicate with
-                  hearing people. This story highlighted the lack of
+                  story of Jon Mowl, the &quot;Man with a Thousand Voices,&quot;
+                  a deaf individual who uses ASL interpreters to communicate
+                  with hearing people. This story highlighted the lack of
                   personalized voice solutions for deaf, hard of hearing, and
                   mute individuals when interpreters aren&apos;t available. We
                   realized how empowering it could be to give people the ability
@@ -221,14 +223,14 @@ export default function MyOwnVoice() {
           <div className="flex w-full mb-4 overflow-hidden mt-4 md:mt-0">
             {[
               {
-                src: "/my-own-voice1.png",
+                src: "/my-own-voice1(l).png",
                 width: 1032,
                 height: 1244,
                 text: "",
                 widthP: "w-[90%]",
               },
               {
-                src: "/my-own-voice2.png",
+                src: "/my-own-voice2(l).png",
                 width: 539,
                 height: 474,
                 text: "Me, post-interview with Lisa Chiango, an assistive tech specialist, who is DeafBlind. She shared so many experiences with me of being in the DeafBlind community and tips for AT.",
