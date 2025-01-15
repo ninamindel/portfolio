@@ -3,6 +3,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { useState } from "react";
 import Link from "next/link";
+import { link } from "fs";
 
 interface HomeCardProps {
   setSelectedContent: React.Dispatch<React.SetStateAction<string>>;
@@ -15,6 +16,7 @@ interface HomeCardProps {
   initialY: number;
   delay: number;
   basis?: string;
+  picture?: string;
 }
 
 export default function HomeCard({
@@ -28,6 +30,7 @@ export default function HomeCard({
   initialY,
   delay,
   basis,
+  picture,
 }: HomeCardProps) {
   const [isHovered, setIsHovered] = useState(false);
   return (
@@ -40,7 +43,11 @@ export default function HomeCard({
               "_blank"
             );
           } else {
-            window.open("https://github.com/ninamindel", "_blank");
+            window.open(
+              "/NinaMindel-resume.pdf",
+              "_blank",
+              "noopener,noreferrer"
+            );
           }
         }
         setIsShifted(true);
@@ -86,7 +93,7 @@ export default function HomeCard({
           setIsHovered(false);
         }}
         style={{
-          cursor: isHovered ? `url("/thumb_tack.png") 10 10, auto` : "default",
+          cursor: isHovered ? `url("/pen_capped.png") 10 10, auto` : "default",
         }}
         animate={
           isHovered
@@ -103,7 +110,6 @@ export default function HomeCard({
           transition={{ duration: cardAppearDuration, delay: delay }}
           className="bg-primary w-full h-full flex flex-col items-end justify-end border-black border shadow-md shadow-black overflow-hidden"
         >
-          {/* {children} */}
           {type === "horizontal" ? (
             <>
               <motion.h1
@@ -126,56 +132,58 @@ export default function HomeCard({
                       }
                 }
                 transition={{ duration: 0.5, ease: "easeInOut" }}
-                className="text-white font-bold text-center"
+                className="text-white font-bold text-center text-[0.5rem] sm:text-[1rem] lg:text-2xl px-2"
               >
                 {linkName}
               </motion.h1>
 
               <div className="relative w-10/12 h-full">
-                <motion.img
-                  src="/cat1.jpg"
-                  alt="Cat 1"
-                  width={16}
-                  height={9}
-                  className="absolute bottom-0 w-full rounded-tl-lg"
-                  initial={{ opacity: 1, y: "100%", x: "50%" }}
-                  animate={
-                    isHovered
-                      ? { y: "20.8%", x: "0%" }
-                      : { y: "100%", x: "50%" }
-                  }
-                  transition={{ duration: 0.5, ease: "easeInOut" }}
-                />
-
-                {/* <motion.img
-                  src="/cat2.jpg"
-                  alt="Cat 2"
-                  width={16}
-                  height={9}
-                  className="absolute bottom-0 w-full rounded-tl-lg"
-                  initial={{ opacity: 1, y: "100%", x: "50%" }}
-                  animate={
-                    isHovered
-                      ? { y: "47.2%", x: "15%" }
-                      : { y: "100%", x: "50%" }
-                  }
-                  transition={{ duration: 0.5, ease: "easeInOut", delay: 0.1 }}
-                />
-
-                <motion.img
-                  src="/cat3.jpeg"
-                  alt="Cat 3"
-                  width={16}
-                  height={9}
-                  className="absolute bottom-0 w-full rounded-tl-lg"
-                  initial={{ opacity: 1, y: "100%", x: "30%" }}
-                  animate={
-                    isHovered
-                      ? { y: "73.6%", x: "0%" }
-                      : { y: "100%", x: "30%" }
-                  }
-                  transition={{ duration: 0.5, ease: "easeInOut", delay: 0.2 }}
-                /> */}
+                {linkName === "My Own Voice" ? (
+                  <motion.img
+                    src="/my-own-voice-cover.png"
+                    alt="Cat 1"
+                    width={659}
+                    height={528}
+                    className="absolute bottom-0 w-full rounded-tl-lg"
+                    initial={{ opacity: 1, y: "100%", x: "50%" }}
+                    animate={
+                      isHovered
+                        ? { y: "45%", x: "0%" }
+                        : { y: "100%", x: "50%" }
+                    }
+                    transition={{ duration: 0.5, ease: "easeInOut" }}
+                  />
+                ) : linkName === "Bespoke Student Solutions" ? (
+                  <motion.img
+                    src="/bespoke-student-solutions-cover.png"
+                    alt="Cat 1"
+                    width={515}
+                    height={387}
+                    className="absolute bottom-0 w-full rounded-tl-lg"
+                    initial={{ opacity: 1, y: "100%", x: "50%" }}
+                    animate={
+                      isHovered
+                        ? { y: "45%", x: "0%" }
+                        : { y: "100%", x: "50%" }
+                    }
+                    transition={{ duration: 0.5, ease: "easeInOut" }}
+                  />
+                ) : linkName === "Mixed Methods Testing" ? (
+                  <motion.img
+                    src="/mixed-methods-testing-cover.png"
+                    alt="Cat 1"
+                    width={445}
+                    height={277}
+                    className="absolute bottom-0 w-full rounded-tl-lg"
+                    initial={{ opacity: 1, y: "100%", x: "50%" }}
+                    animate={
+                      isHovered
+                        ? { y: "35%", x: "0%" }
+                        : { y: "100%", x: "50%" }
+                    }
+                    transition={{ duration: 0.5, ease: "easeInOut" }}
+                  />
+                ) : null}
               </div>
             </>
           ) : type === "vertical" ? (
@@ -189,10 +197,10 @@ export default function HomeCard({
                   y: "-50%",
                 }}
                 animate={
-                  isHovered
+                  false
                     ? { top: "0%", left: "0%", x: "20%", y: "25%", scale: 1 }
                     : {
-                        top: "50%",
+                        top: "15%",
                         left: "50%",
                         x: "-50%",
                         y: "-50%",
@@ -200,12 +208,53 @@ export default function HomeCard({
                       }
                 }
                 transition={{ duration: 0.5, ease: "easeInOut" }}
-                className="text-white text-md sm:text-3xl font-bold"
+                className="text-white text-[0.5rem] sm:text-[1rem] lg:text-2xl xl:text-3xl px-2 font-bold"
               >
                 {linkName}
               </motion.h1>
-
-              <div className="relative w-10/12 h-full">
+              <Image
+                src="/paperclip.png"
+                width={195}
+                height={51}
+                alt="paperclip"
+                className="absolute top-[60%] left-[-6px] -translate-y-1/2 z-10 w-1/4"
+              ></Image>
+              <Image
+                src="/polaroid.png"
+                width={553}
+                height={628}
+                alt="paperclip"
+                className="absolute top-[60%] -translate-y-1/2 left-[45%] -translate-x-1/2 w-3/4 rotate-[-5deg]"
+              ></Image>
+            </>
+          ) : linkName === "Extra Projects" ? (
+            <>
+              <motion.h1
+                initial={{
+                  position: "absolute",
+                  top: "50%",
+                  left: "50%",
+                  x: "-50%",
+                  y: "-50%",
+                }}
+                // animate={
+                //   isHovered
+                //     ? { top: "0%", left: "0%", x: "20%", y: "25%", scale: 1 }
+                //     : {
+                //         top: "50%",
+                //         left: "50%",
+                //         x: "-50%",
+                //         y: "-50%",
+                //         scale: 2,
+                //       }
+                // }
+                // transition={{ duration: 0.5, ease: "easeInOut" }}
+                // className="text-white font-bold text-center text-[0.5rem] sm:text-[1rem] lg:text-3xl px-2"
+                className="text-white font-bold text-center text-lg sm:text-3xl md:text-5xl xl:text-7xl px-2"
+              >
+                {linkName}
+              </motion.h1>
+              {/* <div className="relative w-10/12 h-full">
                 <motion.img
                   src="/cat1.jpg"
                   alt="Cat 1"
@@ -248,7 +297,7 @@ export default function HomeCard({
                   }
                   transition={{ duration: 0.5, ease: "easeInOut" }}
                 />
-              </div>
+              </div> */}
             </>
           ) : type === "link" ? (
             <div
@@ -259,7 +308,7 @@ export default function HomeCard({
                   : "default",
               }}
             >
-              <h1 className="text-white text-md sm:text-3xl font-bold absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+              <h1 className="text-white text-md md:text-4xl lg:text-5xl font-bold absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
                 {linkName}
               </h1>
             </div>

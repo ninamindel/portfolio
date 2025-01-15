@@ -17,7 +17,7 @@
 body {
   color: var(--foreground);
   background: var(--background);
-  cursor: url("/cursor.png"), auto;
+  cursor: url("/pen_uncapped.png"), auto;
   overflow-x: hidden;
 }
 
@@ -29,6 +29,5 @@ body {
 }
 
 .stroked-text {
-  color: #fff; /* Fill color for the text */
-  -webkit-text-stroke: 16px #fff; /* The actual thick white stroke */
+  -webkit-text-stroke: 0.8ex #fff;
 }

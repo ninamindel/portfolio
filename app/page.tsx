@@ -10,6 +10,9 @@ import MyOwnVoice from "./components/MyOwnVoice";
 import dynamic from "next/dynamic";
 import type { AppProps } from "next/app";
 import { MotionConfig } from "framer-motion";
+import BespokeStudentSolutions from "./components/BespokeStudentSolutions";
+import MixedMethodsTesting from "./components/MixedMethodsTesting";
+import ExtraProjects from "./components/ExtraProjects";
 // Dynamically import the DrawCanvas without server-side rendering
 const DrawCanvas = dynamic(() => import("./components/DrawCanvas"), {
   ssr: false,
@@ -241,6 +244,7 @@ export default function Home() {
                       initialY={initialYs}
                       delay={delays[0]}
                       basis="basis-[80%]"
+                      picture="/my-own-voice2.png"
                     ></HomeCard>
                     <HomeCard
                       setSelectedContent={() => {}}
@@ -271,7 +275,7 @@ export default function Home() {
                     <HomeCard
                       setSelectedContent={setSelectedContent}
                       setIsShifted={setIsShifted}
-                      linkName="Elementary Student Solutions"
+                      linkName="Bespoke Student Solutions"
                       type="horizontal"
                       rotateDirection={rotateDirections[3]}
                       cardAppearDuration={cardAppearDuration}
@@ -296,8 +300,8 @@ export default function Home() {
                     <HomeCard
                       setSelectedContent={setSelectedContent}
                       setIsShifted={setIsShifted}
-                      linkName="misc-nina"
-                      type="vertical"
+                      linkName="Extra Projects"
+                      type="not"
                       rotateDirection={rotateDirections[5]}
                       cardAppearDuration={cardAppearDuration}
                       tapeUnfoldDuration={tapeUnfoldDuration}
@@ -321,16 +325,31 @@ export default function Home() {
                 </div>
               </div>
               <div
-                className="w-screen h-full p-4 sm:p-16 flex flex-col gap-16"
+                className="w-screen h-full p-4 sm:p-16 flex flex-col gap-16 relative"
                 ref={contentRef}
               >
-                {selectedContent === "Nina Mindel" ? (
-                  <AboutMe
-                    setIsShifted={setIsShifted}
-                    setSelectedContent={setSelectedContent}
+                <button
+                  className="w-16 h-32 text-black font-bold text-2xl text-start absolute top-0 right-[-4px] sm:right-6"
+                  onClick={() => setIsShifted(false)}
+                >
+                  <Image
+                    src="/home.png"
+                    alt="home"
+                    width={103}
+                    height={460}
+                    className="w-1/2 sm:w-full"
                   />
+                </button>
+                {selectedContent === "Nina Mindel" ? (
+                  <AboutMe />
                 ) : selectedContent === "My Own Voice" ? (
-                  <MyOwnVoice setIsShifted={setIsShifted} />
+                  <MyOwnVoice />
+                ) : selectedContent === "Bespoke Student Solutions" ? (
+                  <BespokeStudentSolutions />
+                ) : selectedContent === "Mixed Methods Testing" ? (
+                  <MixedMethodsTesting />
+                ) : selectedContent === "Extra Projects" ? (
+                  <ExtraProjects />
                 ) : (
                   <></>
                 )}
