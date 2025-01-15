@@ -234,21 +234,21 @@ export default function MyOwnVoice() {
           <div className="flex w-full mb-4 overflow-hidden mt-4 md:mt-0">
             {[
               {
-                src: "/mixed-methods-testing1.png",
+                src: "/my-own-voice1.png",
                 width: 1032,
                 height: 1244,
                 text: "",
                 widthP: "w-[90%]",
               },
               {
-                src: "/mixed-methods-testing2.png",
+                src: "/my-own-voice2.png",
                 width: 539,
                 height: 474,
                 text: "Me post-interview with Lisa Chiango, an assistive tech specialist, who is DeafBlind. She shared so many experiences with me of being in the DeafBlind community and tips for AT.",
                 widthP: "w-[95%]",
               },
               {
-                src: "/mixed-methods-testing3.png",
+                src: "/my-own-voice3.png",
                 width: 1182,
                 height: 1386,
                 text: "",
