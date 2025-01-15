@@ -1,13 +1,11 @@
 "use client";
 import React from "react";
 import Image from "next/image";
-import { delay, motion } from "framer-motion";
-import { useState, useEffect, useRef } from "react";
+import { motion } from "framer-motion";
+import { useState, useEffect } from "react";
 import NextPrev from "./NextPrev";
 
 export default function MixedMethodsTesting() {
-  const initialYs = 40;
-  const cardAppearDuration = 0.5;
   const tapeUnfoldDuration = 0.8;
 
   const [hideCard1, setHideCard1] = useState(false);
@@ -22,15 +20,6 @@ export default function MixedMethodsTesting() {
       setHideCard2(false);
     }
   }, [selectedContent]);
-
-  const fadeVariants = {
-    hidden: { opacity: 0, x: 20 },
-    visible: {
-      opacity: 1,
-      x: 0,
-      transition: { duration: 0.5, delay: 0.3 },
-    },
-  };
 
   return (
     <>
@@ -136,7 +125,7 @@ export default function MixedMethodsTesting() {
               hideCard2 ? "hidden" : ""
             }`}
             onAnimationComplete={() => {
-              // If we've just animated off-screen, hide the div
+              // If we&apos;ve just animated off-screen, hide the div
               if (selectedContent > 1) {
                 setHideCard2(true);
               }
@@ -172,8 +161,8 @@ export default function MixedMethodsTesting() {
                   organization and display of information. Critical errors were
                   difficult to locate, important details were buried in pages of
                   data, and inconsistencies across the interface added to the
-                  confusion. These shortcomings severely hindered the system's
-                  effectiveness and user satisfaction.
+                  confusion. These shortcomings severely hindered the
+                  system&apos;s effectiveness and user satisfaction.
                 </div>
               </div>
             </motion.div>
@@ -189,7 +178,7 @@ export default function MixedMethodsTesting() {
               hideCard1 ? "hidden" : ""
             }`}
             onAnimationComplete={() => {
-              // If we've just animated off-screen, hide the div
+              // If we&apos;ve just animated off-screen, hide the div
               if (selectedContent > 0) {
                 setHideCard1(true);
               }
@@ -217,7 +206,7 @@ export default function MixedMethodsTesting() {
                   company to manage its campus heating and cooling systems.
                   While this partnership reduces the burden of building and
                   maintaining a system in-house, it also requires collaboration
-                  to customize the software to meet Olin's specific needs.
+                  to customize the software to meet Olin&apos;s specific needs.
                   Complaints about the usability of the system prompted us to
                   investigate further. Our goal was to identify the underlying
                   issues and provide actionable recommendations to improve the

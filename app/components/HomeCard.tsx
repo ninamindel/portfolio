@@ -2,8 +2,6 @@ import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { useState } from "react";
-import Link from "next/link";
-import { link } from "fs";
 
 interface HomeCardProps {
   setSelectedContent: React.Dispatch<React.SetStateAction<string>>;
@@ -30,7 +28,6 @@ export default function HomeCard({
   initialY,
   delay,
   basis,
-  picture,
 }: HomeCardProps) {
   const [isHovered, setIsHovered] = useState(false);
   return (

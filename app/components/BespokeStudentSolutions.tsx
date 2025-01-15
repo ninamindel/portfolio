@@ -1,13 +1,11 @@
 "use client";
 import React from "react";
 import Image from "next/image";
-import { delay, motion } from "framer-motion";
+import { motion } from "framer-motion";
 import { useState, useEffect, useRef } from "react";
 import NextPrev from "./NextPrev";
 
 export default function BespokeStudentSolutions() {
-  const initialYs = 40;
-  const cardAppearDuration = 0.5;
   const tapeUnfoldDuration = 0.8;
 
   const [hideCard1, setHideCard1] = useState(false);
@@ -22,15 +20,6 @@ export default function BespokeStudentSolutions() {
       setHideCard2(false);
     }
   }, [selectedContent]);
-
-  const fadeVariants = {
-    hidden: { opacity: 0, x: 20 },
-    visible: {
-      opacity: 1,
-      x: 0,
-      transition: { duration: 0.5, delay: 0.3 },
-    },
-  };
 
   return (
     <>

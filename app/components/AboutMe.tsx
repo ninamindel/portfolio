@@ -176,15 +176,15 @@ export default function AboutMe() {
               transition={{ duration: cardAppearDuration, delay: 0 }}
               className="bg-primary w-full justify-center flex border-black border shadow-md shadow-black text-black font-semibold p-8 text-lg lg:text-3xl xl:text-4xl"
             >
-              Hi, I'm Nina! I'm passionate about designing systems that
-              prioritize accessibility and empower users of all abilities. I
-              believe that great design starts with listening, which is why I've
-              conducted over 160 interviews on topics like orientation &
-              mobility techniques for the blind, communication strategies for
+              Hi, I&apos;m Nina! I&apos;m passionate about designing systems
+              that prioritize accessibility and empower users of all abilities.
+              I believe that great design starts with listening, which is why
+              I&apos;ve conducted over 160 interviews on topics like orientation
+              & mobility techniques for the blind, communication strategies for
               those who are deaf and hard of hearing, and the unique experiences
-              of death doulas. I'm excited to apply my skills in user experience
-              design and research to create solutions that truly meet people's
-              needs.
+              of death doulas. I&apos;m excited to apply my skills in user
+              experience design and research to create solutions that truly meet
+              people&apos;s needs.
             </motion.div>
           </div>
         </div>

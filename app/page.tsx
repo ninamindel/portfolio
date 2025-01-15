@@ -8,12 +8,11 @@ import { Crimson_Text } from "next/font/google";
 import AboutMe from "./components/AboutMe";
 import MyOwnVoice from "./components/MyOwnVoice";
 import dynamic from "next/dynamic";
-import type { AppProps } from "next/app";
 import { MotionConfig } from "framer-motion";
 import BespokeStudentSolutions from "./components/BespokeStudentSolutions";
 import MixedMethodsTesting from "./components/MixedMethodsTesting";
 import ExtraProjects from "./components/ExtraProjects";
-// Dynamically import the DrawCanvas without server-side rendering
+
 const DrawCanvas = dynamic(() => import("./components/DrawCanvas"), {
   ssr: false,
 });

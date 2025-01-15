@@ -1,6 +1,15 @@
 import React from "react";
 import Image from "next/image";
-export default function NextPrev({ selectedContent, setSelectedContent }: any) {
+
+interface NextPrevInterface {
+  selectedContent: number;
+  setSelectedContent: React.Dispatch<React.SetStateAction<number>>;
+}
+
+export default function NextPrev({
+  selectedContent,
+  setSelectedContent,
+}: NextPrevInterface) {
   return (
     <div className="flex flex-row gap-4 w-full justify-center">
       <button
