@@ -7,7 +7,7 @@ export default function NextPrev({ selectedContent, setSelectedContent }: any) {
         onClick={() => setSelectedContent((prev) => prev - 1)}
         className={`w-[33%] min-w-32 ${
           selectedContent === 0 ? "hidden" : ""
-        } hover:cursor-[url('/pen_capped.png')_10_10,_auto]`}
+        } hover:cursor-[url('/pointer.png')_10_10,_auto]`}
       >
         <div className="flex flex-col relative">
           <Image
@@ -31,7 +31,7 @@ export default function NextPrev({ selectedContent, setSelectedContent }: any) {
         }
         className={`w-[33%] min-w-32 ${
           selectedContent >= 2 ? "hidden" : ""
-        } hover:cursor-[url('/pen_capped.png')_10_10,_auto]`}
+        } hover:cursor-[url('/pointer.png')_10_10,_auto]`}
       >
         <div className="flex flex-col relative">
           <Image
