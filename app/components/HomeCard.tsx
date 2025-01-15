@@ -90,7 +90,7 @@ export default function HomeCard({
           setIsHovered(false);
         }}
         style={{
-          cursor: isHovered ? `url("/pointer.png") 10 10, auto` : "default",
+          cursor: isHovered ? `url("/pointer.svg") 10 10, auto` : "default",
         }}
         animate={
           isHovered
