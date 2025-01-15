@@ -8,12 +8,11 @@ import { Crimson_Text } from "next/font/google";
 import AboutMe from "./components/AboutMe";
 import MyOwnVoice from "./components/MyOwnVoice";
 import dynamic from "next/dynamic";
-import type { AppProps } from "next/app";
 import { MotionConfig } from "framer-motion";
 import BespokeStudentSolutions from "./components/BespokeStudentSolutions";
 import MixedMethodsTesting from "./components/MixedMethodsTesting";
 import ExtraProjects from "./components/ExtraProjects";
-// Dynamically import the DrawCanvas without server-side rendering
+
 const DrawCanvas = dynamic(() => import("./components/DrawCanvas"), {
   ssr: false,
 });
@@ -230,7 +229,7 @@ export default function Home() {
               </motion.div>
             </div>
             <div className="flex flex-row w-full h-screen ml-[10vw]">
-              <div className="flex flex-col justify-center w-screen h-[80vh] sm:h-[100vh]">
+              <div className="flex flex-col justify-center w-screen h-[80vh] sm:h-[100vh] min-h-[800px]">
                 <div className="flex flex-row p-8 md:p-10 lg:p-20 gap-8 md:gap-10 lg:gap-20 w-full h-[70%] sm:h-[70%] lg:h-[100%]">
                   <div className="flex flex-col gap-8 md:gap-10 lg:gap-20 flex-grow basis-1/3">
                     <HomeCard

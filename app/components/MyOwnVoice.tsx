@@ -1,13 +1,11 @@
 "use client";
 import React from "react";
 import Image from "next/image";
-import { delay, motion } from "framer-motion";
-import { useState, useEffect, useRef } from "react";
+import { motion } from "framer-motion";
+import { useState, useEffect } from "react";
 import NextPrev from "./NextPrev";
 
 export default function MyOwnVoice() {
-  const initialYs = 40;
-  const cardAppearDuration = 0.5;
   const tapeUnfoldDuration = 0.8;
 
   const [hideCard1, setHideCard1] = useState(false);
@@ -22,15 +20,6 @@ export default function MyOwnVoice() {
       setHideCard2(false);
     }
   }, [selectedContent]);
-
-  const fadeVariants = {
-    hidden: { opacity: 0, x: 20 },
-    visible: {
-      opacity: 1,
-      x: 0,
-      transition: { duration: 0.5, delay: 0.3 },
-    },
-  };
 
   return (
     <>
@@ -114,7 +103,7 @@ export default function MyOwnVoice() {
                 After brainstorming and testing various approaches, we
                 discovered that relating voice characteristics to dogs resonated
                 most with the community. Dogs have distinct, recognizable
-                personalities that aren't confined by gender or age but are
+                personalities that aren&apos;t confined by gender or age but are
                 still relatable and easy to imagine. We built our app around
                 this concept, allowing users to select voices inspired by these
                 characteristics while also enabling further customization of
@@ -135,7 +124,7 @@ export default function MyOwnVoice() {
             className={`flex flex-col h-full w-full absolute ${hideCard2 ? "hidden" : ""
               }`}
             onAnimationComplete={() => {
-              // If we've just animated off-screen, hide the div
+              // If we&apos;ve just animated off-screen, hide the div
               if (selectedContent > 1) {
                 setHideCard2(true);
               }
@@ -168,13 +157,13 @@ export default function MyOwnVoice() {
                   underscored the complexity of creating an inclusive voice
                   personalization tool. For example, voices are often described
                   using characteristics like pitch, age, and gender—attributes
-                  that may not align with everyone's identity or experience. We
-                  wanted to avoid alienating users by imposing traditional
-                  labels, especially for individuals who don't identify with
-                  these binaries or who lack sensory experience with pitch or
-                  tone. This challenge forced us to rethink how to describe and
-                  design voice customization in a way that felt both inclusive
-                  and accessible.
+                  that may not align with everyone&apos;s identity or
+                  experience. We wanted to avoid alienating users by imposing
+                  traditional labels, especially for individuals who don&apos;t
+                  identify with these binaries or who lack sensory experience
+                  with pitch or tone. This challenge forced us to rethink how to
+                  describe and design voice customization in a way that felt
+                  both inclusive and accessible.
                 </div>
               </div>
             </motion.div>
@@ -189,7 +178,7 @@ export default function MyOwnVoice() {
             className={`flex flex-col h-full w-full absolute ${hideCard1 ? "hidden" : ""
               }`}
             onAnimationComplete={() => {
-              // If we've just animated off-screen, hide the div
+              // If we&apos;ve just animated off-screen, hide the div
               if (selectedContent > 0) {
                 setHideCard1(true);
               }
@@ -214,11 +203,11 @@ export default function MyOwnVoice() {
                 </div>
                 <div className="flex flex-col h-full w-full text-black text-[clamp(1rem,1.6vw,1.8rem)] mt-8">
                   At the MIT Disability Hackathon, our team was inspired by the
-                  story of Jon Mowl, the "Man with a Thousand Voices," a deaf
-                  individual who uses ASL interpreters to communicate with
+                  story of Jon Mowl, the &quot;Man with a Thousand Voices,&quot; a
+                  deaf individual who uses ASL interpreters to communicate with
                   hearing people. This story highlighted the lack of
                   personalized voice solutions for deaf, hard of hearing, and
-                  mute individuals when interpreters aren't available. We
+                  mute individuals when interpreters aren&apos;t available. We
                   realized how empowering it could be to give people the ability
                   to create a voice that truly reflects their identity, leading
                   us to explore how to make a more inclusive and personalized
@@ -232,21 +221,21 @@ export default function MyOwnVoice() {
           <div className="flex w-full mb-4 overflow-hidden mt-4 md:mt-0">
             {[
               {
-                src: "/mixed-methods-testing1.png",
+                src: "/my-own-voice1.png",
                 width: 1032,
                 height: 1244,
                 text: "",
                 widthP: "w-[90%]",
               },
               {
-                src: "/mixed-methods-testing2.png",
+                src: "/my-own-voice2.png",
                 width: 539,
                 height: 474,
-                text: "Me post-interview with Lisa Chiango, an assistive tech specialist, who is DeafBlind. She shared so many experiences with me of being in the DeafBlind community and tips for AT.",
+                text: "Me, post-interview with Lisa Chiango, an assistive tech specialist, who is DeafBlind. She shared so many experiences with me of being in the DeafBlind community and tips for AT.",
                 widthP: "w-[95%]",
               },
               {
-                src: "/mixed-methods-testing3.png",
+                src: "/my-own-voice3.png",
                 width: 1182,
                 height: 1386,
                 text: "",

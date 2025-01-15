@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
-import { Crimson_Text } from "next/font/google";
 import "./globals.css";
-import { useState } from "react";
 
 // const crimsonText = Crimson_Text({
 //   subsets: ["latin"],

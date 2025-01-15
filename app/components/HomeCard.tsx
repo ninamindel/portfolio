@@ -2,8 +2,6 @@ import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { useState } from "react";
-import Link from "next/link";
-import { link } from "fs";
 
 interface HomeCardProps {
   setSelectedContent: React.Dispatch<React.SetStateAction<string>>;
@@ -30,7 +28,6 @@ export default function HomeCard({
   initialY,
   delay,
   basis,
-  picture,
 }: HomeCardProps) {
   const [isHovered, setIsHovered] = useState(false);
   return (
@@ -132,7 +129,7 @@ export default function HomeCard({
                       }
                 }
                 transition={{ duration: 0.5, ease: "easeInOut" }}
-                className="text-white font-bold text-center text-[0.5rem] sm:text-[1rem] lg:text-2xl px-2"
+                className="text-white font-bold text-center text-[0.5rem] sm:text-[0.5rem] md:text-md lg:text-xl px-2"
               >
                 {linkName}
               </motion.h1>

@@ -9,7 +9,7 @@ export default function AboutMe() {
   return (
     <>
       <div className="flex flex-row w-full h-24 gap-8 px-8 pr-20">
-        <div className="bg-primary relative h-24 w-full border-black border shadow-md shadow-black text-white font-bold text-5xl flex items-center justify-center">
+        <div className="bg-primary relative h-24 w-full border-black border shadow-md shadow-black text-white font-bold text-3xl sm:text-5xl flex items-center justify-center">
           <div className="rotate-[-30deg] absolute top-[10px] left-[-20px] z-10 scale-[1.2] sm:scale-[1.5]">
             <motion.div
               initial={{ scaleX: 0 }}
@@ -176,15 +176,15 @@ export default function AboutMe() {
               transition={{ duration: cardAppearDuration, delay: 0 }}
               className="bg-primary w-full justify-center flex border-black border shadow-md shadow-black text-black font-regular p-8 text-lg lg:text-3xl xl:text-4xl"
             >
-              Hi, I'm Nina! I'm passionate about designing systems that
-              prioritize accessibility and empower users of all abilities. I
-              believe that great design starts with listening, which is why I've
-              conducted over 160 interviews on topics like orientation &
-              mobility techniques for the blind, communication strategies for
-              those who are deaf and hard of hearing, and the unique healthcare
-              experiences of doulas. I'm excited to apply my skills in user 
-              experience design and research to create solutions that truly meet 
-              people's needs.
+              Hi, I&apos;m Nina! I&apos;m passionate about designing systems
+              that prioritize accessibility and empower users of all abilities.
+              I believe that great design starts with listening, which is why
+              I&apos;ve conducted over 160 interviews on topics like orientation
+              & mobility techniques for the blind, communication strategies for
+              those who are deaf and hard of hearing, and the unique healthcare 
+              experience of doulas. I&apos;m excited to apply my skills in user
+              experience design and research to create solutions that truly meet
+              people&apos;s needs.
             </motion.div>
           </div>
         </div>
