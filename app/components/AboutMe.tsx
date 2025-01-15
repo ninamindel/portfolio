@@ -9,7 +9,7 @@ export default function AboutMe() {
   return (
     <>
       <div className="flex flex-row w-full h-24 gap-8 px-8 pr-20">
-        <div className="bg-primary relative h-24 w-full border-black border shadow-md shadow-black text-white font-bold text-5xl flex items-center justify-center">
+        <div className="bg-primary relative h-24 w-full border-black border shadow-md shadow-black text-white font-bold text-3xl sm:text-5xl flex items-center justify-center">
           <div className="rotate-[-30deg] absolute top-[10px] left-[-20px] z-10 scale-[1.2] sm:scale-[1.5]">
             <motion.div
               initial={{ scaleX: 0 }}

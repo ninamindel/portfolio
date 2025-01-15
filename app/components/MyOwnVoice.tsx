@@ -2,7 +2,7 @@
 import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect } from "react";
 import NextPrev from "./NextPrev";
 
 export default function MyOwnVoice() {
@@ -205,8 +205,8 @@ export default function MyOwnVoice() {
                 </div>
                 <div className="flex flex-col h-full w-full text-black text-[clamp(1rem,2vw,1.8rem)] mt-8">
                   At the MIT Disability Hackathon, our team was inspired by the
-                  story of Jon Mowl, the "Man of a Thousand Voices," a deaf
-                  individual who uses ASL interpreters to communicate with
+                  story of Jon Mowl, the &quot;Man of a Thousand Voices,&quot; a
+                  deaf individual who uses ASL interpreters to communicate with
                   hearing people. This story highlighted the lack of
                   personalized voice solutions for deaf, hard of hearing, and
                   mute individuals when interpreters aren&apos;t available. We
