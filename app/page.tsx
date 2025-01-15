@@ -63,7 +63,7 @@ export default function Home() {
     setHasShifted(true);
   }, [isShifted]);
 
-  const contentRef = useRef(null);
+  const contentRef = useRef<HTMLDivElement | null>(null);
   useEffect(() => {
     function handleResize() {
       if (isShifted) {
