@@ -37,9 +37,9 @@ export default function HomeCard({
     <button
       onClick={() => {
         if (type === "link") {
-          if (linkName === "linkedin") {
+          if (linkName === "LinkedIn") {
             window.open(
-              "https://www.linkedin.com/in/abhishekrathore/",
+              "https://www.linkedin.com/in/ninamindel/",
               "_blank"
             );
           } else {
@@ -213,7 +213,7 @@ export default function HomeCard({
                 {linkName}
               </motion.h1>
               <Image
-                src="/paperclip.png"
+                src="/paperclip.svg"
                 width={195}
                 height={51}
                 alt="paperclip"
@@ -304,7 +304,7 @@ export default function HomeCard({
               className="w-full h-full"
               style={{
                 cursor: isHovered
-                  ? `url("/pointer.png") 10 10, auto`
+                  ? `url("/pointer.svg") 10 10, auto`
                   : "default",
               }}
             >

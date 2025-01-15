@@ -17,7 +17,7 @@
 body {
   color: var(--foreground);
   background: var(--background);
-  cursor: url("/pen_uncapped.png"), auto;
+  cursor: url("/pen_uncapped.svg"), auto;
   overflow-x: hidden;
 }
 

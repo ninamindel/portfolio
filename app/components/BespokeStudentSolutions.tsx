@@ -83,7 +83,7 @@ export default function BespokeStudentSolutions() {
             className="absolute top-[10%] left-7 lg:left-0 z-10"
           >
             <Image
-              src="/binder-clip.png"
+              src="/binder-clip.svg"
               alt="logo"
               width={110}
               height={115}
@@ -158,13 +158,13 @@ export default function BespokeStudentSolutions() {
               <div className="flex flex-col h-full justify-between items-center p-[8%]">
                 <div className="flex flex-col relative w-full items-center justify-center">
                   <div className="p-2 text-black tracking-[15px] text-center text-4xl sm:text-3xl md:text-2xl lg:text-3xl xl:text-5xl font-bold z-10">
-                    THE PROCESS
+                    PROCESS
                   </div>
                   <div className="absolute p-2 mr-2 text-[#7089ef] tracking-[15px] text-center text-4xl sm:text-3xl md:text-2xl lg:text-3xl xl:text-5xl font-bold decoration-[rgba(217,217,217,0.6)] line-through decoration-[40%]">
-                    THE PROCESS
+                    PROCESS
                   </div>
                 </div>
-                <div className="flex flex-col h-full w-full text-black text-[clamp(1rem,1.4vw,1.6rem)] mt-8">
+                <div className="flex flex-col h-full w-full text-black text-[clamp(1rem,1.6vw,1.8rem)] mt-8">
                   With only a few weeks to complete the project, we aimed to
                   create a solution that was both safe and easy for him to adapt
                   to. We wanted a design that supported his physical therapy
@@ -213,7 +213,7 @@ export default function BespokeStudentSolutions() {
                 <div className="absolute p-2 mr-2 text-[#7089ef] tracking-[15px] text-center text-lg sm:text-3xl md:text-lg lg:text-3xl xl:text-4xl 2xl:text-5xl font-bold decoration-[rgba(217,217,217,0.6)] line-through decoration-[40%]">
                   BACKGROUND
                 </div>
-                <div className="flex flex-col h-full w-full text-black text-[clamp(1rem,2vw,1.8rem)] mt-8">
+                <div className="flex flex-col h-full w-full text-black text-[clamp(1rem,1.6vw,1.8rem)] mt-8">
                   Last semester, I had the privilege of working with a playful
                   five-year-old preschooler who has Cockayne syndrome. Our goal
                   was to co-design a product that would improve his quality of

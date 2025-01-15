@@ -60,7 +60,7 @@ export default function AboutMe() {
               className="z-10 absolute top-[-30px] origin-bottom-right"
             >
               <Image
-                src="/thumb_tack.png"
+                src="/thumb_tack.svg"
                 width={68}
                 height={72}
                 alt="Nina Mindel"
@@ -74,7 +74,7 @@ export default function AboutMe() {
               className="w-[85%] "
             />
             <Image
-              src="/handwritten-nina.png"
+              src="/handwritten-nina.svg"
               width={320}
               height={57}
               alt="Nina Mindel"
@@ -174,17 +174,17 @@ export default function AboutMe() {
               whileInView={{ y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: cardAppearDuration, delay: 0 }}
-              className="bg-primary w-full justify-center flex border-black border shadow-md shadow-black text-black font-semibold p-8 text-lg lg:text-3xl xl:text-4xl"
+              className="bg-primary w-full justify-center flex border-black border shadow-md shadow-black text-black font-regular p-8 text-lg lg:text-3xl xl:text-4xl"
             >
               Hi, I'm Nina! I'm passionate about designing systems that
               prioritize accessibility and empower users of all abilities. I
               believe that great design starts with listening, which is why I've
               conducted over 160 interviews on topics like orientation &
               mobility techniques for the blind, communication strategies for
-              those who are deaf and hard of hearing, and the unique experiences
-              of death doulas. I'm excited to apply my skills in user experience
-              design and research to create solutions that truly meet people's
-              needs.
+              those who are deaf and hard of hearing, and the unique healthcare
+              experiences of doulas. I'm excited to apply my skills in user 
+              experience design and research to create solutions that truly meet 
+              people's needs.
             </motion.div>
           </div>
         </div>

@@ -83,7 +83,7 @@ export default function MixedMethodsTesting() {
             className="absolute top-[10%] left-7 lg:left-0 z-10"
           >
             <Image
-              src="/binder-clip.png"
+              src="/binder-clip.svg"
               alt="logo"
               width={110}
               height={115}
@@ -156,10 +156,10 @@ export default function MixedMethodsTesting() {
               <div className="flex flex-col h-full justify-between items-center p-[8%]">
                 <div className="flex flex-col relative w-full items-center justify-center">
                   <div className="p-2 text-black tracking-[15px] text-center text-4xl sm:text-3xl md:text-2xl lg:text-3xl xl:text-5xl font-bold z-10">
-                    THE PROCESS
+                    PROCESS
                   </div>
                   <div className="absolute p-2 mr-2 text-[#7089ef] tracking-[15px] text-center text-4xl sm:text-3xl md:text-2xl lg:text-3xl xl:text-5xl font-bold decoration-[rgba(217,217,217,0.6)] line-through decoration-[40%]">
-                    THE PROCESS
+                    PROCESS
                   </div>
                 </div>
                 <div className="flex flex-col h-full w-full text-black text-[clamp(1rem,1.4vw,1.6rem)] mt-8">
@@ -212,7 +212,7 @@ export default function MixedMethodsTesting() {
                 <div className="absolute p-2 mr-2 text-[#7089ef] tracking-[15px] text-center text-lg sm:text-3xl md:text-lg lg:text-3xl xl:text-4xl 2xl:text-5xl font-bold decoration-[rgba(217,217,217,0.6)] line-through decoration-[40%]">
                   BACKGROUND
                 </div>
-                <div className="flex flex-col h-full w-full text-black text-[clamp(1rem,2vw,1.8rem)] mt-8">
+                <div className="flex flex-col h-full w-full text-black text-[clamp(1rem,1.6vw,1.8rem)] mt-8">
                   Olin College of Engineering relies on an external software
                   company to manage its campus heating and cooling systems.
                   While this partnership reduces the burden of building and

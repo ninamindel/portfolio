@@ -83,7 +83,7 @@ export default function MyOwnVoice() {
             className="absolute top-[10%] left-7 lg:left-0 z-10"
           >
             <Image
-              src="/binder-clip.png"
+              src="/binder-clip.svg"
               alt="logo"
               width={110}
               height={115}
@@ -110,7 +110,7 @@ export default function MyOwnVoice() {
                   SOLUTION
                 </div>
               </div>
-              <div className="flex flex-col h-full w-full text-black text-[clamp(1rem,1.4vw,1.6rem)] mt-8">
+              <div className="flex flex-col h-full w-full text-black text-[clamp(1rem,1.5vw,1.7rem)] mt-8">
                 After brainstorming and testing various approaches, we
                 discovered that relating voice characteristics to dogs resonated
                 most with the community. Dogs have distinct, recognizable
@@ -132,9 +132,8 @@ export default function MyOwnVoice() {
               duration: 1.5,
               ease: "anticipate",
             }}
-            className={`flex flex-col h-full w-full absolute ${
-              hideCard2 ? "hidden" : ""
-            }`}
+            className={`flex flex-col h-full w-full absolute ${hideCard2 ? "hidden" : ""
+              }`}
             onAnimationComplete={() => {
               // If we've just animated off-screen, hide the div
               if (selectedContent > 1) {
@@ -156,10 +155,10 @@ export default function MyOwnVoice() {
               <div className="flex flex-col h-full justify-between items-center p-[8%]">
                 <div className="flex flex-col relative w-full items-center justify-center">
                   <div className="p-2 text-black tracking-[15px] text-center text-4xl sm:text-3xl md:text-2xl lg:text-3xl xl:text-5xl font-bold z-10">
-                    THE PROCESS
+                    PROCESS
                   </div>
                   <div className="absolute p-2 mr-2 text-[#7089ef] tracking-[15px] text-center text-4xl sm:text-3xl md:text-2xl lg:text-3xl xl:text-5xl font-bold decoration-[rgba(217,217,217,0.6)] line-through decoration-[40%]">
-                    THE PROCESS
+                    PROCESS
                   </div>
                 </div>
                 <div className="flex flex-col h-full w-full text-black text-[clamp(1rem,1.4vw,1.6rem)] mt-8">
@@ -187,9 +186,8 @@ export default function MyOwnVoice() {
               duration: 1.5,
               ease: "anticipate",
             }}
-            className={`flex flex-col h-full w-full absolute ${
-              hideCard1 ? "hidden" : ""
-            }`}
+            className={`flex flex-col h-full w-full absolute ${hideCard1 ? "hidden" : ""
+              }`}
             onAnimationComplete={() => {
               // If we've just animated off-screen, hide the div
               if (selectedContent > 0) {
@@ -214,9 +212,9 @@ export default function MyOwnVoice() {
                 <div className="absolute p-2 mr-2 text-[#7089ef] tracking-[15px] text-center text-lg sm:text-3xl md:text-lg lg:text-3xl xl:text-4xl 2xl:text-5xl font-bold decoration-[rgba(217,217,217,0.6)] line-through decoration-[40%]">
                   BACKGROUND
                 </div>
-                <div className="flex flex-col h-full w-full text-black text-[clamp(1rem,2vw,1.8rem)] mt-8">
+                <div className="flex flex-col h-full w-full text-black text-[clamp(1rem,1.6vw,1.8rem)] mt-8">
                   At the MIT Disability Hackathon, our team was inspired by the
-                  story of Jon Mowl, the "Man of a Thousand Voices," a deaf
+                  story of Jon Mowl, the "Man with a Thousand Voices," a deaf
                   individual who uses ASL interpreters to communicate with
                   hearing people. This story highlighted the lack of
                   personalized voice solutions for deaf, hard of hearing, and

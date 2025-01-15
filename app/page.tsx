@@ -64,7 +64,7 @@ export default function Home() {
     setHasShifted(true);
   }, [isShifted]);
 
-  const contentRef = useRef(null);
+  const contentRef = useRef<HTMLDivElement | null>(null);
   useEffect(() => {
     function handleResize() {
       if (isShifted) {
@@ -249,7 +249,7 @@ export default function Home() {
                     <HomeCard
                       setSelectedContent={() => {}}
                       setIsShifted={() => {}}
-                      linkName="resume"
+                      linkName="Resume"
                       type="link"
                       rotateDirection={rotateDirections[1]}
                       cardAppearDuration={cardAppearDuration}
@@ -312,7 +312,7 @@ export default function Home() {
                     <HomeCard
                       setSelectedContent={() => {}}
                       setIsShifted={() => {}}
-                      linkName="linkedin"
+                      linkName="LinkedIn"
                       type="link"
                       rotateDirection={rotateDirections[6]}
                       cardAppearDuration={cardAppearDuration}
@@ -333,7 +333,7 @@ export default function Home() {
                   onClick={() => setIsShifted(false)}
                 >
                   <Image
-                    src="/home.png"
+                    src="/home.svg"
                     alt="home"
                     width={103}
                     height={460}
