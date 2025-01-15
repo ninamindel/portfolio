@@ -233,7 +233,7 @@ export default function MyOwnVoice() {
                 src: "/my-own-voice2.png",
                 width: 539,
                 height: 474,
-                text: "Me post-interview with Lisa Chiango, an assistive tech specialist, who is DeafBlind. She shared so many experiences with me of being in the DeafBlind community and tips for AT.",
+                text: "Me, post-interview with Lisa Chiango, an assistive tech specialist, who is DeafBlind. She shared so many experiences with me of being in the DeafBlind community and tips for AT.",
                 widthP: "w-[95%]",
               },
               {
