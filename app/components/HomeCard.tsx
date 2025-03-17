@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 
 interface HomeCardProps {
   setSelectedContent: React.Dispatch<React.SetStateAction<string>>;
@@ -29,16 +29,37 @@ export default function HomeCard({
   delay,
   basis,
 }: HomeCardProps) {
+  const divRef = useRef(null);
+  const [height, setHeight] = useState(0);
+
+  useEffect(() => {
+    if (divRef.current) {
+      setHeight(divRef.current.offsetHeight);
+
+      // Optional: Use ResizeObserver to update height when it changes
+      const resizeObserver = new ResizeObserver((entries) => {
+        for (let entry of entries) {
+          setHeight(entry.target.offsetHeight);
+        }
+      });
+
+      resizeObserver.observe(divRef.current);
+
+      return () => {
+        if (divRef.current) {
+          resizeObserver.unobserve(divRef.current);
+        }
+      };
+    }
+  }, []);
+
   const [isHovered, setIsHovered] = useState(false);
   return (
     <button
       onClick={() => {
         if (type === "link") {
           if (linkName === "LinkedIn") {
-            window.open(
-              "https://www.linkedin.com/in/ninamindel/",
-              "_blank"
-            );
+            window.open("https://www.linkedin.com/in/ninamindel/", "_blank");
           } else {
             window.open(
               "/NinaMindel-resume.pdf",
@@ -101,6 +122,7 @@ export default function HomeCard({
         className="w-full h-full"
       >
         <motion.div
+          ref={divRef}
           initial={{ y: initialY }}
           whileInView={{ y: 0 }}
           viewport={{ once: true }}
@@ -145,7 +167,7 @@ export default function HomeCard({
                     initial={{ opacity: 1, y: "100%", x: "50%" }}
                     animate={
                       isHovered
-                        ? { y: "45%", x: "0%" }
+                        ? { y: `calc(120% - ${height}px)`, x: "0%" }
                         : { y: "100%", x: "50%" }
                     }
                     transition={{ duration: 0.5, ease: "easeInOut" }}
@@ -160,7 +182,7 @@ export default function HomeCard({
                     initial={{ opacity: 1, y: "100%", x: "50%" }}
                     animate={
                       isHovered
-                        ? { y: "45%", x: "0%" }
+                        ? { y: `calc(120% - ${height}px)`, x: "0%" }
                         : { y: "100%", x: "50%" }
                     }
                     transition={{ duration: 0.5, ease: "easeInOut" }}
@@ -175,7 +197,7 @@ export default function HomeCard({
                     initial={{ opacity: 1, y: "100%", x: "50%" }}
                     animate={
                       isHovered
-                        ? { y: "35%", x: "0%" }
+                        ? { y: `calc(125% - ${height}px)`, x: "0%" }
                         : { y: "100%", x: "50%" }
                     }
                     transition={{ duration: 0.5, ease: "easeInOut" }}
@@ -221,7 +243,7 @@ export default function HomeCard({
                 width={553}
                 height={628}
                 alt="paperclip"
-                className="absolute top-[60%] -translate-y-1/2 left-[45%] -translate-x-1/2 w-3/4 rotate-[-5deg]"
+                className="absolute top-[60%] -translate-y-1/2 left-[45%] -translate-x-1/2 w-[60%] rotate-[-5deg]"
               ></Image>
             </>
           ) : linkName === "Extra Projects" ? (

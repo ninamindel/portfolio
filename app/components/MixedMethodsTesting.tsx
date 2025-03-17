@@ -216,7 +216,7 @@ export default function MixedMethodsTesting() {
             </motion.div>
           </motion.div>
         </div>
-        <div className="w-full md:w-[40%] flex flex-col-reverse md:flex-col items-center justify-start mb-1 md:mb-0">
+        <div className="w-full md:w-[40%] flex flex-col-reverse md:flex-col items-center justify-start mb-1 md:mb-0 min-h-[750px]">
           <div className="flex w-full mb-4 overflow-hidden mt-4 md:mt-0">
             {[
               {

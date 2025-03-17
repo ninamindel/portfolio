@@ -58,7 +58,7 @@ export default function BespokeStudentSolutions() {
           <div>Bespoke Student Solutions</div>
         </div>
       </div>
-      <div className="flex flex-col-reverse md:flex-row w-[90%] self-center h-full relative justify-between">
+      <div className="flex flex-col-reverse md:flex-row w-[90%] self-center h-full relative justify-between min-h-[750px]">
         <div className="w-full md:w-1/2 h-full relative">
           <motion.div
             initial={{ translateX: -90, opacity: 0 }}

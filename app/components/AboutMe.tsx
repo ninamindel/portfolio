@@ -43,7 +43,7 @@ export default function AboutMe() {
           <div>About Me</div>
         </div>
       </div>
-      <div className="flex flex-col lg:flex-row w-[100%] sm:w-[93%] h-full gap-16 lg:gap-8 pb-8">
+      <div className="flex flex-col lg:flex-row w-[100%] sm:w-[93%] h-full gap-16 lg:gap-8 pb-8 min-h-[750px]">
         <div className="basis-[40%] items-center justify-around h-[100%] self-center flex gap-y-16 flex-col sm:flex-row lg:flex-col gap-x-8 lg:gap-x-0">
           <motion.div
             initial={{ y: initialYs }}
@@ -181,7 +181,7 @@ export default function AboutMe() {
               I believe that great design starts with listening, which is why
               I&apos;ve conducted over 160 interviews on topics like orientation
               & mobility techniques for the blind, communication strategies for
-              those who are deaf and hard of hearing, and the unique healthcare 
+              those who are deaf and hard of hearing, and the unique healthcare
               experience of doulas. I&apos;m excited to apply my skills in user
               experience design and research to create solutions that truly meet
               people&apos;s needs.

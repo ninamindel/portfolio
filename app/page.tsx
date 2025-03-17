@@ -210,7 +210,13 @@ export default function Home() {
                   </h1>
                 </div>
               </motion.div>
-              <motion.div
+              <motion.button
+                onClick={() =>
+                  window.scrollTo({
+                    top: document.body.scrollHeight,
+                    behavior: "smooth",
+                  })
+                }
                 className="absolute bottom-8 flex flex-col items-center"
                 style={{
                   opacity: useTransform(mainCardScroll, [0.5, 0.6], [1, 0]),
@@ -220,7 +226,7 @@ export default function Home() {
                   Scroll Down
                 </span>
                 <ChevronDownIcon className="h-8 w-8 text-secondary animate-bounce" />
-              </motion.div>
+              </motion.button>
             </div>
             <div className="flex flex-row w-full h-screen ml-[10vw]">
               <div className="flex flex-col justify-center w-screen h-[80vh] sm:h-[100vh] min-h-[800px]">
