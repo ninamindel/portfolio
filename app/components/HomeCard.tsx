@@ -29,7 +29,7 @@ export default function HomeCard({
   delay,
   basis,
 }: HomeCardProps) {
-  const divRef = useRef(null);
+  const divRef = useRef<HTMLDivElement>(null);
   const [height, setHeight] = useState(0);
 
   useEffect(() => {
@@ -39,7 +39,7 @@ export default function HomeCard({
       // Optional: Use ResizeObserver to update height when it changes
       const resizeObserver = new ResizeObserver((entries) => {
         for (let entry of entries) {
-          setHeight(entry.target.offsetHeight);
+          setHeight((entry.target as HTMLElement).offsetHeight);
         }
       });
 
