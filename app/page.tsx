@@ -7,15 +7,15 @@ import { useRef, useState, useEffect } from "react";
 import { Crimson_Text } from "next/font/google";
 import AboutMe from "./components/AboutMe";
 import MyOwnVoice from "./components/MyOwnVoice";
-import dynamic from "next/dynamic";
+// import dynamic from "next/dynamic";
 import { MotionConfig } from "framer-motion";
 import BespokeStudentSolutions from "./components/BespokeStudentSolutions";
 import MixedMethodsTesting from "./components/MixedMethodsTesting";
 import ExtraProjects from "./components/ExtraProjects";
 
-const DrawCanvas = dynamic(() => import("./components/DrawCanvas"), {
-  ssr: false,
-});
+// const DrawCanvas = dynamic(() => import("./components/DrawCanvas"), {
+//   ssr: false,
+// });
 
 const crimsonText = Crimson_Text({
   subsets: ["latin"],
