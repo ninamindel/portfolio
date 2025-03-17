@@ -61,7 +61,7 @@ export default function Home() {
       });
     }
     setHasShifted(true);
-  }, [isShifted, hasShifted]);
+  }, [isShifted]);
 
   const contentRef = useRef<HTMLDivElement | null>(null);
   useEffect(() => {
@@ -85,7 +85,8 @@ export default function Home() {
       <body className="select-none">
         <MotionConfig reducedMotion="user">
           <motion.div
-            className={`${crimsonText.className} min-h-screen flex flex-col justify-between w-[220vw] overflow-x-hidden bg-[url('/backtile.svg')] bg-repeat`}
+            className={`${crimsonText.className} min-h-screen flex flex-col justify-between w-[220vw] overflow-x-hidden bg-[url('/backtile.svg')] bg-repeat bg-red-500`}
+            // className={`${crimsonText.className} min-h-screen flex flex-col justify-between w-[220vw] overflow-x-hidden bg-red-500`}
             animate={{ x: isShifted ? "-110vw" : "-10vw" }}
             initial={{ x: "-10vw" }}
             transition={{ duration: 1.5, ease: "anticipate" }}
@@ -355,7 +356,7 @@ export default function Home() {
               </div>
             </div>
           </motion.div>
-          <DrawCanvas />
+          {/* <DrawCanvas /> */}
         </MotionConfig>
       </body>
     </html>
