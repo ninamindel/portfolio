@@ -33,21 +33,22 @@ export default function HomeCard({
   const [height, setHeight] = useState(0);
 
   useEffect(() => {
-    if (divRef.current) {
-      setHeight(divRef.current.offsetHeight);
+    const divRefVar = divRef.current;
+    if (divRefVar) {
+      setHeight(divRefVar.offsetHeight);
 
       // Optional: Use ResizeObserver to update height when it changes
       const resizeObserver = new ResizeObserver((entries) => {
-        for (let entry of entries) {
+        for (const entry of entries) {
           setHeight((entry.target as HTMLElement).offsetHeight);
         }
       });
 
-      resizeObserver.observe(divRef.current);
+      resizeObserver.observe(divRefVar);
 
       return () => {
-        if (divRef.current) {
-          resizeObserver.unobserve(divRef.current);
+        if (divRefVar) {
+          resizeObserver.unobserve(divRefVar);
         }
       };
     }

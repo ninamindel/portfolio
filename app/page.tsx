@@ -61,7 +61,7 @@ export default function Home() {
       });
     }
     setHasShifted(true);
-  }, [isShifted]);
+  }, [isShifted, hasShifted]);
 
   const contentRef = useRef<HTMLDivElement | null>(null);
   useEffect(() => {
